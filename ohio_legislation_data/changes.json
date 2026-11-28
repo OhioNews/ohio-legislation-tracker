@@ -1,5 +1,27 @@
 [
   {
+    "run_date": "2026-11-28",
+    "number": "HB397",
+    "title": "Expand allowable uses of profits from jail commissary funds",
+    "status": "became-law",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Signed By The Governor",
+    "last_action_date": "2026-11-24",
+    "url": "https://legiscan.com/OH/bill/HB397/2025"
+  },
+  {
+    "run_date": "2026-11-28",
+    "number": "SB214",
+    "title": "Remove firearm mufflers, suppressors as dangerous ordnance",
+    "status": "became-law",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Signed By The Governor",
+    "last_action_date": "2026-11-24",
+    "url": "https://legiscan.com/OH/bill/SB214/2025"
+  },
+  {
     "run_date": "2026-11-27",
     "number": "HB13",
     "title": "Designate Roy Rogers Day",

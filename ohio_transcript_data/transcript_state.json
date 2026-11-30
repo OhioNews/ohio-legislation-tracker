@@ -7240,5 +7240,22 @@
     "status": "archived",
     "release_date": "2026-11-18",
     "name": "Ohio House Veterans and Military Development Committee - 11-18-2026"
+  },
+  "213008": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-11-30",
+    "release_date": "2026-11-30",
+    "name": "Ohio Controlling Board - 11-30-2026",
+    "program": {
+      "id": 213008,
+      "fullName": "Ohio Controlling Board - 11-30-2026",
+      "releaseDate": "2026-11-30 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001052,
+        "name": "Ohio Controlling Board",
+        "chamber": "JOINT"
+      }
+    }
   }
 }

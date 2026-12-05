@@ -7309,21 +7309,9 @@
     "name": "Ohio Senate Local Government Committee - 12-1-2026"
   },
   "213094": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-02",
+    "status": "archived",
     "release_date": "2026-12-01",
-    "name": "Ohio Senate Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees",
-    "program": {
-      "id": 213094,
-      "fullName": "Ohio Senate Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees",
-      "releaseDate": "2026-12-01 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1001656,
-        "name": "Ohio Senate Medicaid Committee",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees"
   },
   "213076": {
     "status": "archived",
@@ -7331,21 +7319,9 @@
     "name": "Ohio Senate Medicaid Committee - 12-1-2026"
   },
   "213046": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-02",
+    "status": "archived",
     "release_date": "2026-12-01",
-    "name": "Ohio House Transportation Committee - 12-1-2026",
-    "program": {
-      "id": 213046,
-      "fullName": "Ohio House Transportation Committee - 12-1-2026",
-      "releaseDate": "2026-12-01 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1001684,
-        "name": "Ohio House Transportation Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Transportation Committee - 12-1-2026"
   },
   "213036": {
     "status": "archived",
@@ -7363,21 +7339,9 @@
     "name": "Ohio Senate Workforce Development Committee - 12-1-2026"
   },
   "213040": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-02",
+    "status": "archived",
     "release_date": "2026-12-01",
-    "name": "Ohio House Arts, Athletics and Tourism Committee - 12-1-2026",
-    "program": {
-      "id": 213040,
-      "fullName": "Ohio House Arts, Athletics and Tourism Committee - 12-1-2026",
-      "releaseDate": "2026-12-01 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002058,
-        "name": "Ohio House Arts, Athletics and Tourism Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Arts, Athletics and Tourism Committee - 12-1-2026"
   },
   "213115": {
     "status": "awaiting_captions",
@@ -7397,21 +7361,9 @@
     }
   },
   "213038": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-02",
+    "status": "archived",
     "release_date": "2026-12-01",
-    "name": "Ohio House Children and Human Services Committee - 12-1-2026",
-    "program": {
-      "id": 213038,
-      "fullName": "Ohio House Children and Human Services Committee - 12-1-2026",
-      "releaseDate": "2026-12-01 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002059,
-        "name": "Ohio House Children and Human Services Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Children and Human Services Committee - 12-1-2026"
   },
   "213039": {
     "status": "archived",
@@ -7451,21 +7403,9 @@
     "name": "Ohio House Judiciary Committee - 12-1-2026"
   },
   "213093": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-02",
+    "status": "archived",
     "release_date": "2026-12-01",
-    "name": "Ohio House Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees",
-    "program": {
-      "id": 213093,
-      "fullName": "Ohio House Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees",
-      "releaseDate": "2026-12-01 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002067,
-        "name": "Ohio House Medicaid Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Medicaid Committee - 12-1-2026 - Joint Meeting of Medicaid Committees"
   },
   "213069": {
     "status": "archived",
@@ -7539,38 +7479,14 @@
     "name": "Ohio House Commerce and Labor Committee - 12-2-2026"
   },
   "213075": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Financial Institutions Committee - 12-2-2026",
-    "program": {
-      "id": 213075,
-      "fullName": "Ohio House Financial Institutions Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000742,
-        "name": "Ohio House Financial Institutions Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Financial Institutions Committee - 12-2-2026"
   },
   "213042": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Rules And Reference Committee - 12-2-2026",
-    "program": {
-      "id": 213042,
-      "fullName": "Ohio House Rules And Reference Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000747,
-        "name": "Ohio House Rules And Reference Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Rules And Reference Committee - 12-2-2026"
   },
   "213032": {
     "status": "archived",
@@ -7578,21 +7494,9 @@
     "name": "Ohio House Ways And Means Committee - 12-2-2026"
   },
   "213041": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio Senate Government Oversight and Reform Committee - 12-2-2026",
-    "program": {
-      "id": 213041,
-      "fullName": "Ohio Senate Government Oversight and Reform Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000975,
-        "name": "Ohio Senate Government Oversight and Reform Committee",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate Government Oversight and Reform Committee - 12-2-2026"
   },
   "213096": {
     "status": "archived",
@@ -7637,21 +7541,9 @@
     "name": "Ohio House Development Committee - 12-2-2026"
   },
   "213077": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Energy Committee - 12-2-2026",
-    "program": {
-      "id": 213077,
-      "fullName": "Ohio House Energy Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002063,
-        "name": "Ohio House Energy Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Energy Committee - 12-2-2026"
   },
   "213097": {
     "status": "archived",
@@ -7664,54 +7556,18 @@
     "name": "Ohio House Local Government Committee - 12-2-2026"
   },
   "213048": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Natural Resources Committee - 12-2-2026",
-    "program": {
-      "id": 213048,
-      "fullName": "Ohio House Natural Resources Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": null,
-      "series": {
-        "id": 1002068,
-        "name": "Ohio House Natural Resources Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Natural Resources Committee - 12-2-2026"
   },
   "213099": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Public Insurance and Pensions Committee - 12-2-2026",
-    "program": {
-      "id": 213099,
-      "fullName": "Ohio House Public Insurance and Pensions Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002069,
-        "name": "Ohio House Public Insurance and Pensions Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Public Insurance and Pensions Committee - 12-2-2026"
   },
   "213072": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-03",
+    "status": "archived",
     "release_date": "2026-12-02",
-    "name": "Ohio House Veterans and Military Development Committee - 12-2-2026",
-    "program": {
-      "id": 213072,
-      "fullName": "Ohio House Veterans and Military Development Committee - 12-2-2026",
-      "releaseDate": "2026-12-02 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002072,
-        "name": "Ohio House Veterans and Military Development Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Veterans and Military Development Committee - 12-2-2026"
   }
 }

@@ -1,6 +1,50 @@
 [
   {
     "run_date": "2026-12-08",
+    "number": "HB1046",
+    "title": "Regards electric bicycles, micromobility and mobility devices",
+    "status": "introduced",
+    "prev_status": null,
+    "is_new": true,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-08",
+    "url": "https://legiscan.com/OH/bill/HB1046/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HR599",
+    "title": "Honoring the Woodridge High School boys cross country team on winning the 2026 Division III State Championship.",
+    "status": "passed",
+    "prev_status": null,
+    "is_new": true,
+    "last_action": "Adopted",
+    "last_action_date": "2026-12-08",
+    "url": "https://legiscan.com/OH/bill/HR599/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HCR41",
+    "title": "Encourage Governor, others to recognize Workers Memorial Day",
+    "status": "introduced",
+    "prev_status": "in-committee",
+    "is_new": false,
+    "last_action": "Reported: Commerce and Labor",
+    "last_action_date": "2026-12-08",
+    "url": "https://legiscan.com/OH/bill/HCR41/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "SB253",
+    "title": "Designate Black Ohioan Civil War Medal of Honor Recipient Day",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Reported: Veterans and Military Development",
+    "last_action_date": "2026-12-08",
+    "url": "https://legiscan.com/OH/bill/SB253/2025"
+  },
+  {
+    "run_date": "2026-12-08",
     "number": "HB117",
     "title": "Enact The Pledge of Allegiance Act",
     "status": "passed-chamber",

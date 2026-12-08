@@ -7569,5 +7569,115 @@
     "status": "archived",
     "release_date": "2026-12-02",
     "name": "Ohio House Veterans and Military Development Committee - 12-2-2026"
+  },
+  "213175": {
+    "status": "archived",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Health Committee - 12-8-2026"
+  },
+  "213169": {
+    "status": "archived",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Insurance Committee - 12-8-2026"
+  },
+  "213173": {
+    "status": "archived",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Ways And Means Committee - 12-8-2026"
+  },
+  "213148": {
+    "status": "archived",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Technology and Innovation Committee - 12-8-2026"
+  },
+  "213191": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-08",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Transportation Committee - 12-8-2026",
+    "program": {
+      "id": 213191,
+      "fullName": "Ohio House Transportation Committee - 12-8-2026",
+      "releaseDate": "2026-12-08 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001684,
+        "name": "Ohio House Transportation Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213171": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-08",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Children and Human Services Committee - 12-8-2026",
+    "program": {
+      "id": 213171,
+      "fullName": "Ohio House Children and Human Services Committee - 12-8-2026",
+      "releaseDate": "2026-12-08 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002059,
+        "name": "Ohio House Children and Human Services Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213204": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-08",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Education Committee - 12-8-2026 Part 2",
+    "program": {
+      "id": 213204,
+      "fullName": "Ohio House Education Committee - 12-8-2026 Part 2",
+      "releaseDate": "2026-12-08 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002062,
+        "name": "Ohio House Education Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213168": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-08",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Education Committee - 12-8-2026",
+    "program": {
+      "id": 213168,
+      "fullName": "Ohio House Education Committee - 12-8-2026",
+      "releaseDate": "2026-12-08 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002062,
+        "name": "Ohio House Education Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213172": {
+    "status": "archived",
+    "release_date": "2026-12-08",
+    "name": "Ohio House General Government Committee - 12-8-2026"
+  },
+  "213170": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-08",
+    "release_date": "2026-12-08",
+    "name": "Ohio House Judiciary Committee - 12-8-2026",
+    "program": {
+      "id": 213170,
+      "fullName": "Ohio House Judiciary Committee - 12-8-2026",
+      "releaseDate": "2026-12-08 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002065,
+        "name": "Ohio House Judiciary Committee",
+        "chamber": "HOUSE"
+      }
+    }
   }
 }

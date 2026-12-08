@@ -1,5 +1,247 @@
 [
   {
+    "run_date": "2026-12-08",
+    "number": "HB117",
+    "title": "Enact The Pledge of Allegiance Act",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB117/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB162",
+    "title": "Enact the My Child-My Chart Act",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB162/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB180",
+    "title": "Bar adverse employment action against precinct election officials",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB180/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB252",
+    "title": "Modify offenses of burglary, breaking and entering, and trespass",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB252/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB260",
+    "title": "Regards courts and court procedures",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Informally passed",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB260/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB372",
+    "title": "Enact the Larry Henderson Act",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB372/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB478",
+    "title": "Create jury tampering offense; revise court intimidation offenses",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB478/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB503",
+    "title": "Regards voter approval of municipal income tax reciprocity credit",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB503/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB532",
+    "title": "Regards custody of children who cannot be released to a parent",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/HB532/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB560",
+    "title": "Enact the Protect Our Parents Act",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB560/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB648",
+    "title": "Regulate digital asset kiosks; register as money transmitters",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB648/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB652",
+    "title": "Regards time frames for insurance policy nonrenewal notifications",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB652/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB686",
+    "title": "Enact the Parker Kahle Act",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB686/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB765",
+    "title": "Modify the affordable single-family home credit",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB765/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB843",
+    "title": "Require elector approval for a municipal traffic camera program",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB843/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB860",
+    "title": "Adopt the Zebra Swallowtail as the state butterfly",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB860/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB945",
+    "title": "Regards regulation of hospice care programs",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB945/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB948",
+    "title": "Regards electric bicycle operation, education, and traffic safety",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB948/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HB969",
+    "title": "Revise the composition of some local boards of health",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HB969/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "HCR19",
+    "title": "Urge congressional delegation to uphold federalism re: elections",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Offered",
+    "last_action_date": "2026-12-07",
+    "url": "https://legiscan.com/OH/bill/HCR19/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "SB306",
+    "title": "Regards insurance transactions, plans, and policies",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/SB306/2025"
+  },
+  {
+    "run_date": "2026-12-08",
+    "number": "SB328",
+    "title": "Regards Education and Workforce Return on Investment Initiative",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Sent To The Governor",
+    "last_action_date": "2026-12-04",
+    "url": "https://legiscan.com/OH/bill/SB328/2025"
+  },
+  {
     "run_date": "2026-12-04",
     "number": "HB125",
     "title": "Regards excused school absences for 4-H and FFA programs",
@@ -1340,27 +1582,5 @@
     "last_action": "Introduced",
     "last_action_date": "2026-11-24",
     "url": "https://legiscan.com/OH/bill/SB340/2025"
-  },
-  {
-    "run_date": "2026-11-23",
-    "number": "HR507",
-    "title": "Affirm religious liberty protections for incarcerated individuals",
-    "status": "in-committee",
-    "prev_status": null,
-    "is_new": true,
-    "last_action": "Introduced and Referred to Committee: General Government",
-    "last_action_date": "2026-11-10",
-    "url": "https://legiscan.com/OH/bill/HR507/2025"
-  },
-  {
-    "run_date": "2026-11-23",
-    "number": "HR554",
-    "title": "Urge Congress to extend visas for Ukrainian refugees",
-    "status": "in-committee",
-    "prev_status": null,
-    "is_new": true,
-    "last_action": "Introduced and Referred to Committee: Government Oversight",
-    "last_action_date": "2026-11-10",
-    "url": "https://legiscan.com/OH/bill/HR554/2025"
   }
 ]

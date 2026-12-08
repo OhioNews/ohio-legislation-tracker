@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T07:34:34.219141Z",
+  "fetched_at": "2026-12-08T01:43:58.823709Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
@@ -14,6 +14,94 @@
       "url": "calendar/events/cmte_j_orsc_1_2026-12-10-1000_1582",
       "status": "Scheduled",
       "agenda_items": []
+    },
+    {
+      "allDay": null,
+      "backgroundColor": "#ad3838",
+      "start": "2026-12-08T09:30:00",
+      "end": "T",
+      "id": null,
+      "title": "House Children and Human Services Committee Meeting",
+      "textColor": "#ffffff",
+      "url": "calendar/events/cmte_h_children_human_services_1_2026-12-08-0930_1587",
+      "status": "Scheduled",
+      "agenda_items": [
+        {
+          "id": "hb1043",
+          "headline": "H. B. No. 1043",
+          "title": "Measure the performance of public children services agencies",
+          "subject": "",
+          "status": "2nd Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": false,
+          "possible_sub_bill": true,
+          "item_type": "hearing",
+          "index": 0
+        },
+        {
+          "id": "hb537",
+          "headline": "H. B. No. 537",
+          "title": "Regulate midwifery, birth centers; designate Day of the Midwife",
+          "subject": "healthcare",
+          "status": "4th Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": false,
+          "possible_sub_bill": true,
+          "item_type": "hearing",
+          "index": 1
+        },
+        {
+          "id": "hb781",
+          "headline": "H. B. No. 781",
+          "title": "Regards procedures for inspecting child care providers",
+          "subject": "healthcare",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 2
+        },
+        {
+          "id": "hb782",
+          "headline": "H. B. No. 782",
+          "title": "Enact the At-Home Infant Care Program Act",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 3
+        },
+        {
+          "id": "hb885",
+          "headline": "H. B. No. 885",
+          "title": "Enact the Family Home Visits Act",
+          "subject": "healthcare",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 4
+        }
+      ]
     },
     {
       "allDay": null,
@@ -102,21 +190,6 @@
           "index": 4
         },
         {
-          "id": "hb868",
-          "headline": "H. B. No. 868",
-          "title": "Regards high school instruction on peace officer interactions",
-          "subject": "education",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 5
-        },
-        {
           "id": "hb1012",
           "headline": "H. B. No. 1012",
           "title": "Regards certain school district special education costs",
@@ -129,7 +202,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 6
+          "index": 5
         },
         {
           "id": "sb113",
@@ -144,7 +217,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 7
+          "index": 6
         }
       ]
     },
@@ -190,21 +263,6 @@
           "index": 1
         },
         {
-          "id": "hcr11",
-          "headline": "H. C. R. No. 11",
-          "title": "Condemn, apologize for displacement of Randolph Freedpeople",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 2
-        },
-        {
           "id": "hb362",
           "headline": "H. B. No. 362",
           "title": "Regulate fraudulent synthetic media for influencing elections",
@@ -217,7 +275,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 3
+          "index": 2
         },
         {
           "id": "hb400",
@@ -232,7 +290,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 4
+          "index": 3
         },
         {
           "id": "hb470",
@@ -247,7 +305,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 5
+          "index": 4
         },
         {
           "id": "hb743",
@@ -262,7 +320,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 6
+          "index": 5
         },
         {
           "id": "hb761",
@@ -277,7 +335,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 7
+          "index": 6
         },
         {
           "id": "hr211",
@@ -292,12 +350,27 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 8
+          "index": 7
         },
         {
           "id": "hb871",
           "headline": "H. B. No. 871",
           "title": "Designate Gun Violence Awareness Month",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 8
+        },
+        {
+          "id": "hb1000",
+          "headline": "H. B. No. 1000",
+          "title": "Regulate deceptive synthetic media with intent to affect election",
           "subject": "",
           "status": "1st Hearing",
           "proponent": false,
@@ -368,6 +441,36 @@
           "index": 2
         },
         {
+          "id": "hcr50",
+          "headline": "H. C. R. No. 50",
+          "title": "Rescind certain Director of Health Journal Entries",
+          "subject": "healthcare",
+          "status": "2nd Hearing",
+          "proponent": true,
+          "opponent": true,
+          "interested_party": true,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 3
+        },
+        {
+          "id": "hb1038",
+          "headline": "H. B. No. 1038",
+          "title": "Revise GA authority to rescind Director of Health actions, orders",
+          "subject": "healthcare",
+          "status": "2nd Hearing",
+          "proponent": true,
+          "opponent": true,
+          "interested_party": true,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 4
+        },
+        {
           "id": "hb300",
           "headline": "H. B. No. 300",
           "title": "Prohibit conversion therapy for minors by certain professionals",
@@ -380,7 +483,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 3
+          "index": 5
         },
         {
           "id": "hb521",
@@ -395,37 +498,22 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 4
-        },
-        {
-          "id": "hb573",
-          "headline": "H. B. No. 573",
-          "title": "Create the Pediatric Cancer Research Fund",
-          "subject": "healthcare",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 5
-        },
-        {
-          "id": "hb809",
-          "headline": "H. B. No. 809",
-          "title": "Regards electronic monitoring in long-term care facility",
-          "subject": "healthcare",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
           "index": 6
+        },
+        {
+          "id": "hb783",
+          "headline": "H. B. No. 783",
+          "title": "Regards notice of possibility of reversing a chemical abortion",
+          "subject": "healthcare",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 7
         },
         {
           "id": "hb835",
@@ -440,7 +528,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 7
+          "index": 8
         },
         {
           "id": "hb841",
@@ -455,7 +543,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 8
+          "index": 9
         },
         {
           "id": "hb856",
@@ -470,67 +558,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 9
-        },
-        {
-          "id": "hb870",
-          "headline": "H. B. No. 870",
-          "title": "Enact Mental Health Systems Coord., Crisis Prevention Comm. Act",
-          "subject": "healthcare",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
           "index": 10
-        },
-        {
-          "id": "hb892",
-          "headline": "H. B. No. 892",
-          "title": "Enact the Ohio-Made Prescription Drug Act",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 11
-        },
-        {
-          "id": "hb906",
-          "headline": "H. B. No. 906",
-          "title": "Establish the Healthy Aging Task Force",
-          "subject": "healthcare",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 12
-        },
-        {
-          "id": "hcr50",
-          "headline": "H. C. R. No. 50",
-          "title": "Rescind certain Director of Health Journal Entries",
-          "subject": "healthcare",
-          "status": "2nd Hearing",
-          "proponent": true,
-          "opponent": true,
-          "interested_party": true,
-          "sponsor": false,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 13
         }
       ]
     },

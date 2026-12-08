@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T01:43:58.823709Z",
+  "fetched_at": "2026-12-08T17:59:26.155750Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
@@ -767,21 +767,6 @@
           "index": 7
         },
         {
-          "id": "hb177",
-          "headline": "H. B. No. 177",
-          "title": "Allow motion for new trial, other relief based on new evidence",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 8
-        },
-        {
           "id": "hjr4",
           "headline": "H. J. R. No. 4",
           "title": "CA:Reconcile same sex marriage law; right to interracial marriage",
@@ -794,7 +779,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 9
+          "index": 8
         },
         {
           "id": "hb728",
@@ -809,7 +794,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 10
+          "index": 9
         },
         {
           "id": "sb422",
@@ -824,7 +809,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 11
+          "index": 10
         },
         {
           "id": "sb146",
@@ -839,7 +824,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 12
+          "index": 11
         },
         {
           "id": "sb421",
@@ -854,7 +839,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 13
+          "index": 12
         }
       ]
     },

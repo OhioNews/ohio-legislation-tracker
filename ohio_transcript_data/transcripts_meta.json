@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-08T18:58:02.258660+00:00",
-  "archived_total": 1487,
+  "last_updated": "2026-12-09T21:32:49.116809+00:00",
+  "archived_total": 1494,
   "last_run": {
-    "archived": 5,
-    "awaiting_captions": 12,
+    "archived": 7,
+    "awaiting_captions": 6,
     "captions_unavailable": 0
   }
 }

@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-10T14:02:28.272254Z",
+  "fetched_at": "2026-12-11T09:03:53.543456Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
     {
       "allDay": null,
-      "backgroundColor": "#476b9c",
-      "start": "2026-12-10T10:00:00",
+      "backgroundColor": "#ad3838",
+      "start": "2026-12-16T10:30:00",
       "end": "T",
       "id": null,
-      "title": "Senate Ohio Retirement Study Council Committee Meeting",
+      "title": "House Rules and Reference Committee Meeting",
       "textColor": "#ffffff",
-      "url": "calendar/events/cmte_j_orsc_1_2026-12-10-1000_1582",
+      "url": "calendar/events/cmte_h_rules_ref_1_2026-12-16-0800_1592",
       "status": "Scheduled",
       "agenda_items": []
     },

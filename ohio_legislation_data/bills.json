@@ -44009,5 +44009,22 @@
     "committee": null,
     "subject": "criminal-justice",
     "url": "https://legiscan.com/OH/bill/HB1046/2025"
+  },
+  {
+    "bill_id": 2167057,
+    "number": "SR483",
+    "chamber": "senate",
+    "title": "Honoring the Dalton High School girls volleyball team on winning the 2026 Division VI State Championship.",
+    "description": "Honoring the Dalton High School girls volleyball team on winning the 2026 Division VI State Championship.",
+    "status": "passed",
+    "status_code": 4,
+    "status_date": "2026-12-09",
+    "last_action": "Adopted",
+    "last_action_date": "2026-12-09",
+    "effective_date": "",
+    "sponsor": "Sen. Al Landis (R-SD-031)",
+    "committee": null,
+    "subject": "general",
+    "url": "https://legiscan.com/OH/bill/SR483/2025"
   }
 ]

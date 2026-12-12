@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T05:39:50.424316Z",
+  "fetched_at": "2026-12-12T21:55:08.503729Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
@@ -320,9 +320,9 @@
           "title": "Enact the Rental Home Marketplace Guarantees Act",
           "subject": "",
           "status": "2nd Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
+          "proponent": true,
+          "opponent": true,
+          "interested_party": true,
           "sponsor": false,
           "possible_vote": true,
           "possible_sub_bill": false,

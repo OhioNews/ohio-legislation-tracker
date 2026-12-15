@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T07:36:26.439675Z",
+  "fetched_at": "2026-12-15T09:56:02.956241Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
@@ -276,6 +276,18 @@
     {
       "allDay": null,
       "backgroundColor": "#476b9c",
+      "start": "2026-12-15T14:00:00",
+      "end": "T",
+      "id": null,
+      "title": "Senate Finance Committee Meeting",
+      "textColor": "#ffffff",
+      "url": "calendar/events/cmte_s_finance_1_2026-12-15-0200_1591",
+      "status": "Scheduled",
+      "agenda_items": []
+    },
+    {
+      "allDay": null,
+      "backgroundColor": "#476b9c",
       "start": "2026-12-15T15:30:00",
       "end": "T",
       "id": null,
@@ -472,8 +484,35 @@
           "possible_sub_bill": false,
           "item_type": "hearing",
           "index": 3
+        },
+        {
+          "id": "hb463",
+          "headline": "Sub. H. B. No. 463",
+          "title": "Revise driver education requirements",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": true,
+          "opponent": true,
+          "interested_party": true,
+          "sponsor": true,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 4
         }
       ]
+    },
+    {
+      "allDay": null,
+      "backgroundColor": "#476b9c",
+      "start": "2026-12-16T11:00:00",
+      "end": "T",
+      "id": null,
+      "title": "Senate General Government Committee Meeting",
+      "textColor": "#ffffff",
+      "url": "calendar/events/cmte_s_gen_govt_1_2026-12-16-1100_1632",
+      "status": "Scheduled",
+      "agenda_items": []
     },
     {
       "allDay": null,
@@ -1153,7 +1192,7 @@
           "opponent": false,
           "interested_party": false,
           "sponsor": false,
-          "possible_vote": false,
+          "possible_vote": true,
           "possible_sub_bill": true,
           "item_type": "hearing",
           "index": 0
@@ -1483,6 +1522,34 @@
     {
       "allDay": null,
       "backgroundColor": "#ad3838",
+      "start": "2026-12-16T12:00:00",
+      "end": "T",
+      "id": null,
+      "title": "House General Government Committee Meeting",
+      "textColor": "#ffffff",
+      "url": "calendar/events/cmte_h_gen_govt_1_2026-12-16-1200_1633",
+      "status": "Scheduled",
+      "agenda_items": [
+        {
+          "id": "sb320",
+          "headline": "Am. S. B. No. 320",
+          "title": "Enter into the Athletic Trainer Compact",
+          "subject": "healthcare",
+          "status": "5th Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "allDay": null,
+      "backgroundColor": "#ad3838",
       "start": "2026-12-16T10:00:00",
       "end": "T",
       "id": null,
@@ -1491,21 +1558,6 @@
       "url": "calendar/events/cmte_h_govt_1_2026-12-16-1000_1615",
       "status": "Scheduled",
       "agenda_items": [
-        {
-          "id": "hr31",
-          "headline": "H. R. No. 31",
-          "title": "Recognize the Nepali-Bhutanese refugee crisis",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 0
-        },
         {
           "id": "hb221",
           "headline": "H. B. No. 221",
@@ -1519,7 +1571,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 1
+          "index": 0
         }
       ]
     },
@@ -1666,6 +1718,21 @@
           "index": 1
         },
         {
+          "id": "sb393",
+          "headline": "Sub. S. B. No. 393",
+          "title": "Regards sexually oriented offenses involving juveniles, animals",
+          "subject": "criminal-justice",
+          "status": "4th Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": true,
+          "item_type": "hearing",
+          "index": 2
+        },
+        {
           "id": "sb146",
           "headline": "Sub. S. B. No. 146",
           "title": "Codify the common law action for piercing the corporate veil",
@@ -1678,7 +1745,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 2
+          "index": 3
         },
         {
           "id": "sb55",
@@ -1693,67 +1760,7 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
-          "index": 3
-        },
-        {
-          "id": "hb90",
-          "headline": "H. B. No. 90",
-          "title": "Define antisemitism for certain purposes",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
           "index": 4
-        },
-        {
-          "id": "hb177",
-          "headline": "H. B. No. 177",
-          "title": "Allow motion for new trial, other relief based on new evidence",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 5
-        },
-        {
-          "id": "hb136",
-          "headline": "H. B. No. 136",
-          "title": "Prohibit sexual orientation or gender identity discrimination",
-          "subject": "",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 6
-        },
-        {
-          "id": "hb352",
-          "headline": "H. B. No. 352",
-          "title": "Expand offense of domestic violence, weapons under disability",
-          "subject": "criminal-justice",
-          "status": "1st Hearing",
-          "proponent": false,
-          "opponent": false,
-          "interested_party": false,
-          "sponsor": true,
-          "possible_vote": false,
-          "possible_sub_bill": false,
-          "item_type": "hearing",
-          "index": 7
         },
         {
           "id": "hb670",
@@ -1768,7 +1775,67 @@
           "possible_vote": false,
           "possible_sub_bill": false,
           "item_type": "hearing",
+          "index": 5
+        },
+        {
+          "id": "hb90",
+          "headline": "H. B. No. 90",
+          "title": "Define antisemitism for certain purposes",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 6
+        },
+        {
+          "id": "hb177",
+          "headline": "H. B. No. 177",
+          "title": "Allow motion for new trial, other relief based on new evidence",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 7
+        },
+        {
+          "id": "hb136",
+          "headline": "H. B. No. 136",
+          "title": "Prohibit sexual orientation or gender identity discrimination",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
           "index": 8
+        },
+        {
+          "id": "hb352",
+          "headline": "H. B. No. 352",
+          "title": "Expand offense of domestic violence, weapons under disability",
+          "subject": "criminal-justice",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 9
         }
       ]
     },
@@ -1966,7 +2033,98 @@
       "textColor": "#ffffff",
       "url": "calendar/events/cmte_h_trans_1_2026-12-15-0330_1608",
       "status": "Scheduled",
-      "agenda_items": []
+      "agenda_items": [
+        {
+          "id": "sb119",
+          "headline": "S. B. No. 119",
+          "title": "Designate the Freedom Parkway",
+          "subject": "",
+          "status": "2nd Hearing",
+          "proponent": false,
+          "opponent": true,
+          "interested_party": true,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": true,
+          "item_type": "hearing",
+          "index": 1
+        },
+        {
+          "id": "hb776",
+          "headline": "H. B. No. 776",
+          "title": "Regards motorcycle lane filtering and lane splitting",
+          "subject": "criminal-justice",
+          "status": "5th Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 2
+        },
+        {
+          "id": "sb281",
+          "headline": "Sub. S. B. No. 281",
+          "title": "Allow county comm to award a franchise for public transit system",
+          "subject": "",
+          "status": "3rd Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 3
+        },
+        {
+          "id": "sb419",
+          "headline": "S. B. No. 419",
+          "title": "Revise temporary instruction permit eligibility, requirements",
+          "subject": "",
+          "status": "3rd Hearing",
+          "proponent": true,
+          "opponent": true,
+          "interested_party": true,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 4
+        },
+        {
+          "id": "sb280",
+          "headline": "Sub. S. B. No. 280",
+          "title": "Allow registration of a humvee as a historical motor vehicle",
+          "subject": "",
+          "status": "4th Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 5
+        },
+        {
+          "id": "hb894",
+          "headline": "H. B. No. 894",
+          "title": "Regards financial responsibility, debt-related license suspension",
+          "subject": "",
+          "status": "1st Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": true,
+          "possible_vote": false,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 6
+        }
+      ]
     },
     {
       "allDay": null,
@@ -2065,18 +2223,6 @@
       "title": "House Joint Committee on Agency Rule Review Committee Meeting",
       "textColor": "#ffffff",
       "url": "calendar/events/cmte_j_jcarr_1_2026-12-17-0130_1593",
-      "status": "Scheduled",
-      "agenda_items": []
-    },
-    {
-      "allDay": null,
-      "backgroundColor": "#ad3838",
-      "start": "2026-12-14T13:00:00",
-      "end": "T",
-      "id": null,
-      "title": "House Study Committee to Evaluate the Placement of Delinquent Children in Residential Facilities Committee Meeting",
-      "textColor": "#ffffff",
-      "url": "calendar/events/cmte_spec_delinquent_children_1_2026-12-14-0100_1594",
       "status": "Scheduled",
       "agenda_items": []
     }

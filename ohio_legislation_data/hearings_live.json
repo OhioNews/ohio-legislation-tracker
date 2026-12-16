@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T16:58:15.486628Z",
+  "fetched_at": "2026-12-16T23:55:22.415813Z",
   "general_assembly": 136,
   "source": "https://www.legislature.ohio.gov/schedules/calendar-data",
   "events": [
@@ -105,14 +105,30 @@
     {
       "allDay": null,
       "backgroundColor": "#476b9c",
-      "start": "2026-12-16T11:00:00",
+      "start": "2026-12-16T15:15:00",
       "end": "T",
       "id": null,
       "title": "Senate General Government Committee Meeting",
       "textColor": "#ffffff",
       "url": "calendar/events/cmte_s_gen_govt_1_2026-12-16-1100_1632",
       "status": "Scheduled",
-      "agenda_items": []
+      "agenda_items": [
+        {
+          "id": "hb463",
+          "headline": "Sub. H. B. No. 463",
+          "title": "Revise driver education requirements",
+          "subject": "",
+          "status": "2nd Hearing",
+          "proponent": false,
+          "opponent": false,
+          "interested_party": false,
+          "sponsor": false,
+          "possible_vote": true,
+          "possible_sub_bill": false,
+          "item_type": "hearing",
+          "index": 0
+        }
+      ]
     },
     {
       "allDay": null,

@@ -7827,5 +7827,197 @@
     "status": "archived",
     "release_date": "2026-12-15",
     "name": "Ohio House Public Safety Committee - 12-15-2026"
+  },
+  "213271": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Commerce and Labor Committee - 12-16-2026",
+    "program": {
+      "id": 213271,
+      "fullName": "Ohio House Commerce and Labor Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1000737,
+        "name": "Ohio House Commerce and Labor Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213272": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Ways And Means Committee - 12-16-2026",
+    "program": {
+      "id": 213272,
+      "fullName": "Ohio House Ways And Means Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1000750,
+        "name": "Ohio House Ways And Means Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213280": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Government Oversight Committee - 12-16-2026",
+    "program": {
+      "id": 213280,
+      "fullName": "Ohio House Government Oversight Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001315,
+        "name": "Ohio House Government Oversight Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213279": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio Senate Local Government Committee - 12-16-2026",
+    "program": {
+      "id": 213279,
+      "fullName": "Ohio Senate Local Government Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001655,
+        "name": "Ohio Senate Local Government Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213471": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Transportation Committee - 12-15-2026 Part 2",
+    "program": {
+      "id": 213471,
+      "fullName": "Ohio House Transportation Committee - 12-15-2026 Part 2",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001684,
+        "name": "Ohio House Transportation Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213270": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio Senate Public Utilities Committee - 12-16-2026",
+    "program": {
+      "id": 213270,
+      "fullName": "Ohio Senate Public Utilities Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002056,
+        "name": "Ohio Senate Public Utilities Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213273": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Development Committee - 12-16-2026",
+    "program": {
+      "id": 213273,
+      "fullName": "Ohio House Development Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002061,
+        "name": "Ohio House Development Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213448": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Education Committee - 12-15-2026 Part 2",
+    "program": {
+      "id": 213448,
+      "fullName": "Ohio House Education Committee - 12-15-2026 Part 2",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002062,
+        "name": "Ohio House Education Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213351": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House General Government Committee - 12-16-2026",
+    "program": {
+      "id": 213351,
+      "fullName": "Ohio House General Government Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002064,
+        "name": "Ohio House General Government Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213342": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Judiciary Committee - 12-16-2026",
+    "program": {
+      "id": 213342,
+      "fullName": "Ohio House Judiciary Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002065,
+        "name": "Ohio House Judiciary Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213269": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Local Government Committee - 12-16-2026",
+    "program": {
+      "id": 213269,
+      "fullName": "Ohio House Local Government Committee - 12-16-2026",
+      "releaseDate": "2026-12-16 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002066,
+        "name": "Ohio House Local Government Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213278": {
+    "status": "archived",
+    "release_date": "2026-12-16",
+    "name": "Ohio House Natural Resources Committee - 12-16-2026"
   }
 }

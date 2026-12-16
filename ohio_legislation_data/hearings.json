@@ -1,37 +1,19 @@
 [
   {
-    "id": "1939681_2026-12-16",
+    "id": "2030647_2026-12-16",
     "date": "2026-12-16",
-    "time": "08:30",
+    "time": "09:45",
     "chamber": "house",
     "committee": "unknown",
     "committee_full": "Unknown",
     "type": "Hearing",
-    "location": "Room 017",
-    "description": "Senate Conference Committee on H. B. No. 3 C., 1st Hearing",
+    "location": "North Hearing Room",
+    "description": "Senate Judiciary A., 6th Hearing, No Testimony",
     "bills": [
       {
-        "number": "HB3",
-        "title": "Enact the School Bus Safety Act",
-        "url": "https://legiscan.com/OH/bill/HB3/2025"
-      }
-    ]
-  },
-  {
-    "id": "1939681_2026-12-16",
-    "date": "2026-12-16",
-    "time": "18:30",
-    "chamber": "house",
-    "committee": "unknown",
-    "committee_full": "Unknown",
-    "type": "Hearing",
-    "location": "Room 313",
-    "description": "House Conference Committee on H.B. No 3 Thomas, C., 1st Hearing",
-    "bills": [
-      {
-        "number": "HB3",
-        "title": "Enact the School Bus Safety Act",
-        "url": "https://legiscan.com/OH/bill/HB3/2025"
+        "number": "HB260",
+        "title": "Regards courts and court procedures",
+        "url": "https://legiscan.com/OH/bill/HB260/2025"
       }
     ]
   }

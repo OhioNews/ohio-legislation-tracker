@@ -1,6 +1,94 @@
 [
   {
     "run_date": "2026-12-16",
+    "number": "HB372",
+    "title": "Enact the Larry Henderson Act",
+    "status": "became-law",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Signed By The Governor",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/HB372/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "HB603",
+    "title": "Prohibit certain clauses from conservancy district contracts",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Reported - Substitute: Agriculture and Natural Resources",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/HB603/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "HB776",
+    "title": "Regards motorcycle lane filtering and lane splitting",
+    "status": "introduced",
+    "prev_status": "in-committee",
+    "is_new": false,
+    "last_action": "Reported: Transportation",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/HB776/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "SB82",
+    "title": "Specify election official status for public records law purposes",
+    "status": "introduced",
+    "prev_status": "in-committee",
+    "is_new": false,
+    "last_action": "Reported: General Government",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/SB82/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "SB119",
+    "title": "Designate the Freedom Parkway",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Reported - Substitute: Transportation",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/SB119/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "SB163",
+    "title": "Regards AI images, simulated child porn, replica identity fraud",
+    "status": "passed-chamber",
+    "prev_status": "passed-chamber",
+    "is_new": false,
+    "last_action": "Reported - Substitute: Technology and Innovation",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/SB163/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "SB278",
+    "title": "Permit monetary damages against municipal corps with gun controls",
+    "status": "passed",
+    "prev_status": "passed",
+    "is_new": false,
+    "last_action": "Veto receipt",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/SB278/2025"
+  },
+  {
+    "run_date": "2026-12-16",
+    "number": "SB495",
+    "title": "Increase fuel tax rates, registration fees for certain vehicles",
+    "status": "introduced",
+    "prev_status": null,
+    "is_new": true,
+    "last_action": "Introduced",
+    "last_action_date": "2026-12-15",
+    "url": "https://legiscan.com/OH/bill/SB495/2025"
+  },
+  {
+    "run_date": "2026-12-16",
     "number": "HB3",
     "title": "Enact the School Bus Safety Act",
     "status": "passed",

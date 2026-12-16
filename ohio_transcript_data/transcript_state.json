@@ -7634,5 +7634,198 @@
         "chamber": "JOINT"
       }
     }
+  },
+  "213337": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Finance Committee - 12-15-2026"
+  },
+  "213290": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Education Committee - 12-15-2026",
+    "program": {
+      "id": 213290,
+      "fullName": "Ohio Senate Education Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1000473,
+        "name": "Ohio Senate Education Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213331": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Health Committee - 12-15-2026"
+  },
+  "213349": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Agriculture and Natural Resources Committee - 12-15-2026",
+    "program": {
+      "id": 213349,
+      "fullName": "Ohio Senate Agriculture and Natural Resources Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1000972,
+        "name": "Ohio Senate Agriculture and Natural Resources Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213275": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Technology and Innovation Committee - 12-15-2026"
+  },
+  "213288": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Select Committee on Gaming - 12-15-2026"
+  },
+  "213334": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate General Government Committee - 12-15-2026",
+    "program": {
+      "id": 213334,
+      "fullName": "Ohio Senate General Government Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 1384,
+      "series": {
+        "id": 1001653,
+        "name": "Ohio Senate General Government Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213276": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Transportation Committee - 12-15-2026",
+    "program": {
+      "id": 213276,
+      "fullName": "Ohio House Transportation Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1001684,
+        "name": "Ohio House Transportation Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213338": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Sunset Review Committee - 12-15-2026",
+    "program": {
+      "id": 213338,
+      "fullName": "Ohio Sunset Review Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 182,
+      "series": {
+        "id": 1001912,
+        "name": "Ohio Sunset Review Committee",
+        "chamber": "JOINT"
+      }
+    }
+  },
+  "213277": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Armed Services, Veterans Affairs and Public Safety Committee - 12-15-2026",
+    "program": {
+      "id": 213277,
+      "fullName": "Ohio Senate Armed Services, Veterans Affairs and Public Safety Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002052,
+        "name": "Ohio Senate Armed Services, Veterans Affairs and Public Safety Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213341": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Energy Committee - 12-15-2026 - 6:15pm",
+    "program": {
+      "id": 213341,
+      "fullName": "Ohio Senate Energy Committee - 12-15-2026 - 6:15pm",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002053,
+        "name": "Ohio Senate Energy Committee",
+        "chamber": "SENATE"
+      }
+    }
+  },
+  "213332": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Energy Committee - 12-15-2026 - 10:00am"
+  },
+  "213340": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio Senate Financial Institutions, Insurance and Technology Committee - 12-15-2026"
+  },
+  "213333": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Children and Human Services Committee - 12-15-2026"
+  },
+  "213339": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Education Committee - 12-15-2026",
+    "program": {
+      "id": 213339,
+      "fullName": "Ohio House Education Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 3600,
+      "series": {
+        "id": 1002062,
+        "name": "Ohio House Education Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213268": {
+    "status": "awaiting_captions",
+    "first_seen": "2026-12-16",
+    "release_date": "2026-12-15",
+    "name": "Ohio House General Government Committee - 12-15-2026",
+    "program": {
+      "id": 213268,
+      "fullName": "Ohio House General Government Committee - 12-15-2026",
+      "releaseDate": "2026-12-15 00:00:00",
+      "duration": 1439,
+      "series": {
+        "id": 1002064,
+        "name": "Ohio House General Government Committee",
+        "chamber": "HOUSE"
+      }
+    }
+  },
+  "213274": {
+    "status": "archived",
+    "release_date": "2026-12-15",
+    "name": "Ohio House Public Safety Committee - 12-15-2026"
   }
 }

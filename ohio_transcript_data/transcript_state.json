@@ -7747,21 +7747,9 @@
     "name": "Ohio House General Government Committee - 12-16-2026"
   },
   "213342": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-16",
+    "status": "archived",
     "release_date": "2026-12-16",
-    "name": "Ohio House Judiciary Committee - 12-16-2026",
-    "program": {
-      "id": 213342,
-      "fullName": "Ohio House Judiciary Committee - 12-16-2026",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002065,
-        "name": "Ohio House Judiciary Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Judiciary Committee - 12-16-2026"
   },
   "213269": {
     "status": "archived",
@@ -8038,20 +8026,8 @@
     }
   },
   "213209": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-18",
+    "status": "archived",
     "release_date": "2026-12-17",
-    "name": "Ohio Joint Committee on Agency Rule Review - 12-17-2026",
-    "program": {
-      "id": 213209,
-      "fullName": "Ohio Joint Committee on Agency Rule Review - 12-17-2026",
-      "releaseDate": "2026-12-17 00:00:00",
-      "duration": 1800,
-      "series": {
-        "id": 1000632,
-        "name": "Ohio Joint Committee on Agency Rule Review",
-        "chamber": "JOINT"
-      }
-    }
+    "name": "Ohio Joint Committee on Agency Rule Review - 12-17-2026"
   }
 }

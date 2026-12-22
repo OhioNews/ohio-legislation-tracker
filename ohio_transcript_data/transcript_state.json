@@ -7818,55 +7818,19 @@
     "name": "Ohio Senate - 12-16-2026"
   },
   "213511": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-17",
+    "status": "archived",
     "release_date": "2026-12-17",
-    "name": "Ohio House of Representatives - 12-17-2026 Part 4",
-    "program": {
-      "id": 213511,
-      "fullName": "Ohio House of Representatives - 12-17-2026 Part 4",
-      "releaseDate": "2026-12-17 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 26,
-        "name": "Ohio House of Representatives",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House of Representatives - 12-17-2026 Part 4"
   },
   "213508": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-17",
+    "status": "archived",
     "release_date": "2026-12-16",
-    "name": "Ohio House of Representatives - 12-16-2026 Part 3",
-    "program": {
-      "id": 213508,
-      "fullName": "Ohio House of Representatives - 12-16-2026 Part 3",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 26,
-        "name": "Ohio House of Representatives",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House of Representatives - 12-16-2026 Part 3"
   },
   "213473": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-17",
+    "status": "archived",
     "release_date": "2026-12-16",
-    "name": "Ohio House of Representatives - 12-16-2026 Part 2",
-    "program": {
-      "id": 213473,
-      "fullName": "Ohio House of Representatives - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 26,
-        "name": "Ohio House of Representatives",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House of Representatives - 12-16-2026 Part 2"
   },
   "213201": {
     "status": "archived",

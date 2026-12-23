@@ -7522,21 +7522,10 @@
     "name": "Ohio House Children and Human Services Committee - 12-8-2026"
   },
   "213204": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-08",
     "release_date": "2026-12-08",
-    "name": "Ohio House Education Committee - 12-8-2026 Part 2",
-    "program": {
-      "id": 213204,
-      "fullName": "Ohio House Education Committee - 12-8-2026 Part 2",
-      "releaseDate": "2026-12-08 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002062,
-        "name": "Ohio House Education Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Education Committee - 12-8-2026 Part 2"
   },
   "213168": {
     "status": "archived",

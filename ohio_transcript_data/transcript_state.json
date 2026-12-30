@@ -7553,21 +7553,9 @@
     "name": "Ohio Retirement Study Council - 12-10-2026"
   },
   "213199": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-15",
+    "status": "archived",
     "release_date": "2026-12-14",
-    "name": "Ohio Controlling Board - 12-14-2026",
-    "program": {
-      "id": 213199,
-      "fullName": "Ohio Controlling Board - 12-14-2026",
-      "releaseDate": "2026-12-14 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1001052,
-        "name": "Ohio Controlling Board",
-        "chamber": "JOINT"
-      }
-    }
+    "name": "Ohio Controlling Board - 12-14-2026"
   },
   "213337": {
     "status": "archived",
@@ -7610,21 +7598,9 @@
     "name": "Ohio House Transportation Committee - 12-15-2026"
   },
   "213338": {
-    "status": "awaiting_captions",
-    "first_seen": "2026-12-16",
+    "status": "archived",
     "release_date": "2026-12-15",
-    "name": "Ohio Sunset Review Committee - 12-15-2026",
-    "program": {
-      "id": 213338,
-      "fullName": "Ohio Sunset Review Committee - 12-15-2026",
-      "releaseDate": "2026-12-15 00:00:00",
-      "duration": 182,
-      "series": {
-        "id": 1001912,
-        "name": "Ohio Sunset Review Committee",
-        "chamber": "JOINT"
-      }
-    }
+    "name": "Ohio Sunset Review Committee - 12-15-2026"
   },
   "213277": {
     "status": "archived",

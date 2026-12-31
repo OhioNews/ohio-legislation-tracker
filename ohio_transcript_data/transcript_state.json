@@ -7663,21 +7663,10 @@
     "name": "Ohio Senate Local Government Committee - 12-16-2026"
   },
   "213471": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-16",
     "release_date": "2026-12-16",
-    "name": "Ohio House Transportation Committee - 12-15-2026 Part 2",
-    "program": {
-      "id": 213471,
-      "fullName": "Ohio House Transportation Committee - 12-15-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1001684,
-        "name": "Ohio House Transportation Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Transportation Committee - 12-15-2026 Part 2"
   },
   "213270": {
     "status": "archived",
@@ -7690,21 +7679,10 @@
     "name": "Ohio House Development Committee - 12-16-2026"
   },
   "213448": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-16",
     "release_date": "2026-12-16",
-    "name": "Ohio House Education Committee - 12-15-2026 Part 2",
-    "program": {
-      "id": 213448,
-      "fullName": "Ohio House Education Committee - 12-15-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002062,
-        "name": "Ohio House Education Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Education Committee - 12-15-2026 Part 2"
   },
   "213351": {
     "status": "archived",

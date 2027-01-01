@@ -7705,55 +7705,22 @@
     "name": "Ohio House Natural Resources Committee - 12-16-2026"
   },
   "213510": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate - 12-16-2026 Part 4",
-    "program": {
-      "id": 213510,
-      "fullName": "Ohio Senate - 12-16-2026 Part 4",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 25,
-        "name": "Ohio Senate",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate - 12-16-2026 Part 4"
   },
   "213507": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate - 12-16-2026 Part 3",
-    "program": {
-      "id": 213507,
-      "fullName": "Ohio Senate - 12-16-2026 Part 3",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 25,
-        "name": "Ohio Senate",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate - 12-16-2026 Part 3"
   },
   "213474": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate - 12-16-2026 Part 2",
-    "program": {
-      "id": 213474,
-      "fullName": "Ohio Senate - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 25,
-        "name": "Ohio Senate",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate - 12-16-2026 Part 2"
   },
   "213200": {
     "status": "archived",
@@ -7781,21 +7748,10 @@
     "name": "Ohio House of Representatives - 12-16-2026"
   },
   "213505": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio House Finance Committee - 12-16-2026 Part 2",
-    "program": {
-      "id": 213505,
-      "fullName": "Ohio House Finance Committee - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 107904,
-        "name": "Ohio House Finance Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Finance Committee - 12-16-2026 Part 2"
   },
   "213369": {
     "status": "archived",
@@ -7813,21 +7769,10 @@
     "name": "Ohio House Health Committee - 12-16-2026"
   },
   "213506": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio House Rules And Reference Committee - 12-16-2026 Part 2",
-    "program": {
-      "id": 213506,
-      "fullName": "Ohio House Rules And Reference Committee - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000747,
-        "name": "Ohio House Rules And Reference Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Rules And Reference Committee - 12-16-2026 Part 2"
   },
   "213347": {
     "status": "archived",
@@ -7840,55 +7785,22 @@
     "name": "Ohio Senate Government Oversight and Reform Committee - 12-16-2026"
   },
   "213509": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 4",
-    "program": {
-      "id": 213509,
-      "fullName": "Ohio Senate Judiciary Committee - 12-16-2026 Part 4",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000978,
-        "name": "Ohio Senate Judiciary Committee",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 4"
   },
   "213504": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 3",
-    "program": {
-      "id": 213504,
-      "fullName": "Ohio Senate Judiciary Committee - 12-16-2026 Part 3",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000978,
-        "name": "Ohio Senate Judiciary Committee",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 3"
   },
   "213503": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 2",
-    "program": {
-      "id": 213503,
-      "fullName": "Ohio Senate Judiciary Committee - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1000978,
-        "name": "Ohio Senate Judiciary Committee",
-        "chamber": "SENATE"
-      }
-    }
+    "name": "Ohio Senate Judiciary Committee - 12-16-2026 Part 2"
   },
   "213345": {
     "status": "archived",
@@ -7916,21 +7828,10 @@
     "name": "Ohio Senate Energy Committee - 12-16-2026"
   },
   "213472": {
-    "status": "awaiting_captions",
+    "status": "captions_unavailable",
     "first_seen": "2026-12-17",
     "release_date": "2026-12-16",
-    "name": "Ohio House Judiciary Committee - 12-16-2026 Part 2",
-    "program": {
-      "id": 213472,
-      "fullName": "Ohio House Judiciary Committee - 12-16-2026 Part 2",
-      "releaseDate": "2026-12-16 00:00:00",
-      "duration": 3600,
-      "series": {
-        "id": 1002065,
-        "name": "Ohio House Judiciary Committee",
-        "chamber": "HOUSE"
-      }
-    }
+    "name": "Ohio House Judiciary Committee - 12-16-2026 Part 2"
   },
   "213209": {
     "status": "archived",
